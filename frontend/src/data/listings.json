@@ -1,0 +1,3816 @@
+[
+  {
+    "id": "zd-001",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 450,
+    "pricePerTonne": 15800,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Каневская, склад «Каневской»",
+      "latitude": 46.073,
+      "longitude": 38.968
+    },
+    "participant": {
+      "id": "kuban-kolos",
+      "name": "Кубанский колос",
+      "contactName": "Алексей",
+      "email": "kuban-kolos@example.invalid"
+    },
+    "publishedOn": "2026-11-16",
+    "minimumTonnes": 25,
+    "grainQuality": {
+      "moisture": 13.2,
+      "protein": 12.8,
+      "gluten": 25,
+      "harvestYear": 2026
+    }
+  },
+  {
+    "id": "zd-002",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 320,
+    "pricePerTonne": 12400,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, площадка «Степная»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "don-ravnina",
+      "name": "Донская равнина",
+      "contactName": "Мария",
+      "email": "don-ravnina@example.invalid"
+    },
+    "publishedOn": "2026-11-16",
+    "minimumTonnes": 20,
+    "grainQuality": {
+      "moisture": 13.5,
+      "protein": 11.4,
+      "harvestYear": 2026
+    }
+  },
+  {
+    "id": "zd-003",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 600,
+    "pricePerTonne": 13900,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Лиски, пункт приёмки «Лискинский»",
+      "latitude": 50.981,
+      "longitude": 39.497
+    },
+    "participant": {
+      "id": "chernozem-plus",
+      "name": "Чернозёмье Плюс",
+      "contactName": "Никита",
+      "email": "chernozem-plus@example.invalid"
+    },
+    "publishedOn": "2026-11-15",
+    "minimumTonnes": 35,
+    "grainQuality": {
+      "moisture": 14,
+      "protein": 9.5
+    }
+  },
+  {
+    "id": "zd-004",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 280,
+    "pricePerTonne": 14700,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Ипатовский»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "predgorye-agro",
+      "name": "Предгорье Агро",
+      "contactName": "Ирина",
+      "email": "predgorye-agro@example.invalid"
+    },
+    "publishedOn": "2026-11-15"
+  },
+  {
+    "id": "zd-005",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 140,
+    "pricePerTonne": 11300,
+    "region": "Орловская область",
+    "location": {
+      "address": "г. Ливны, склад «Ливенский»",
+      "latitude": 52.426,
+      "longitude": 37.608
+    },
+    "participant": {
+      "id": "orel-pole",
+      "name": "Орловское поле",
+      "contactName": "Елена",
+      "email": "orel-pole@example.invalid"
+    },
+    "publishedOn": "2026-11-14",
+    "minimumTonnes": 10,
+    "grainQuality": {
+      "moisture": 13.6,
+      "harvestYear": 2026
+    }
+  },
+  {
+    "id": "zd-006",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 500,
+    "pricePerTonne": 15300,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Тихорецк, пункт приёмки «Тихорецкий»",
+      "latitude": 45.855,
+      "longitude": 40.121
+    },
+    "participant": {
+      "id": "yug-melnitsa",
+      "name": "Южная Мельница",
+      "contactName": "Ольга",
+      "email": "yug-melnitsa@example.invalid"
+    },
+    "publishedOn": "2026-11-14",
+    "minimumTonnes": 25,
+    "grainQuality": {
+      "moisture": 14,
+      "protein": 12,
+      "gluten": 24
+    }
+  },
+  {
+    "id": "zd-007",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 750,
+    "pricePerTonne": 16100,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Зерноград, склад «Зерноградский»",
+      "latitude": 46.849,
+      "longitude": 40.312
+    },
+    "participant": {
+      "id": "don-ravnina",
+      "name": "Донская равнина",
+      "contactName": "Мария",
+      "email": "don-ravnina@example.invalid"
+    },
+    "publishedOn": "2026-11-13"
+  },
+  {
+    "id": "zd-008",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 25400,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Алейск, склад «Алейский»",
+      "latitude": 52.493,
+      "longitude": 82.78
+    },
+    "participant": {
+      "id": "altai-zerno",
+      "name": "Алтайское зерно",
+      "contactName": "Денис",
+      "email": "altai-zerno@example.invalid"
+    },
+    "publishedOn": "2026-11-13"
+  },
+  {
+    "id": "zd-009",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 120,
+    "pricePerTonne": 14300,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Брюховецкая, склад «Брюховецкий»",
+      "latitude": 45.807,
+      "longitude": 38.997
+    },
+    "participant": {
+      "id": "kuban-kolos",
+      "name": "Кубанский колос",
+      "contactName": "Алексей",
+      "email": "kuban-kolos@example.invalid"
+    },
+    "publishedOn": "2026-11-12"
+  },
+  {
+    "id": "zd-010",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 220,
+    "pricePerTonne": 10800,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Скопинский»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "oka-muka",
+      "name": "Окская мука",
+      "contactName": "Павел",
+      "email": "oka-muka@example.invalid"
+    },
+    "publishedOn": "2026-11-12",
+    "minimumTonnes": 20,
+    "grainQuality": {
+      "moisture": 14,
+      "harvestYear": 2026
+    }
+  },
+  {
+    "id": "zd-011",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 520,
+    "pricePerTonne": 14500,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Бобровский»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "voronezh-polya",
+      "name": "Воронежские поля",
+      "contactName": "Татьяна",
+      "email": "voronezh-polya@example.invalid"
+    },
+    "publishedOn": "2026-11-11"
+  },
+  {
+    "id": "zd-012",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 200,
+    "pricePerTonne": 13100,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Балашов, склад «Балашовский»",
+      "latitude": 51.548,
+      "longitude": 43.161
+    },
+    "participant": {
+      "id": "hoper-niva",
+      "name": "Хопёрские нивы",
+      "contactName": "Роман",
+      "email": "hoper-niva@example.invalid"
+    },
+    "publishedOn": "2026-11-11"
+  },
+  {
+    "id": "zd-013",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 360,
+    "pricePerTonne": 12100,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Светлоград, пункт приёмки «Светлый»",
+      "latitude": 45.33,
+      "longitude": 42.852
+    },
+    "participant": {
+      "id": "predgorye-agro",
+      "name": "Предгорье Агро",
+      "contactName": "Ирина",
+      "email": "predgorye-agro@example.invalid"
+    },
+    "publishedOn": "2026-11-10"
+  },
+  {
+    "id": "zd-014",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 160,
+    "pricePerTonne": 11200,
+    "region": "Орловская область",
+    "location": {
+      "address": "г. Мценск, склад «Мценский»",
+      "latitude": 53.279,
+      "longitude": 36.575
+    },
+    "participant": {
+      "id": "turgenev-pole",
+      "name": "Тургеневское поле",
+      "contactName": "Виктор",
+      "email": "turgenev-pole@example.invalid"
+    },
+    "publishedOn": "2026-11-10"
+  },
+  {
+    "id": "zd-015",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 199,
+    "pricePerTonne": 15750,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Каневская, склад «Каневской»",
+      "latitude": 46.073,
+      "longitude": 38.968
+    },
+    "participant": {
+      "id": "kuban-kolos",
+      "name": "Кубанский колос",
+      "contactName": "Алексей",
+      "email": "kuban-kolos@example.invalid"
+    },
+    "publishedOn": "2026-11-13"
+  },
+  {
+    "id": "zd-016",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 200,
+    "pricePerTonne": 15850,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Каневская, склад «Каневской»",
+      "latitude": 46.073,
+      "longitude": 38.968
+    },
+    "participant": {
+      "id": "kuban-kolos",
+      "name": "Кубанский колос",
+      "contactName": "Алексей",
+      "email": "kuban-kolos@example.invalid"
+    },
+    "publishedOn": "2026-11-13"
+  },
+  {
+    "id": "zd-017",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 14200,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Тихорецк, пункт приёмки «Кубанский створ Торг»",
+      "latitude": 45.855,
+      "longitude": 40.121
+    },
+    "participant": {
+      "id": "grain-01-2",
+      "name": "Кубанский створ Торг",
+      "contactName": "Павел",
+      "email": "grain-01-2@example.invalid"
+    },
+    "publishedOn": "2026-11-12"
+  },
+  {
+    "id": "zd-018",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 350,
+    "pricePerTonne": 13850,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, пункт приёмки «Донской меридиан»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-11-12"
+  },
+  {
+    "id": "zd-019",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 26050,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ставрополь, склад «Предгорный поток»",
+      "latitude": 45.05,
+      "longitude": 41.98
+    },
+    "participant": {
+      "id": "grain-03-1",
+      "name": "Предгорный поток",
+      "contactName": "Вера",
+      "email": "grain-03-1@example.invalid"
+    },
+    "publishedOn": "2026-11-12"
+  },
+  {
+    "id": "zd-020",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 11350,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Воронеж, пункт приёмки «Чернозёмный тракт»",
+      "latitude": 51.6654,
+      "longitude": 39.1868
+    },
+    "participant": {
+      "id": "grain-04-1",
+      "name": "Чернозёмный тракт",
+      "contactName": "Михаил",
+      "email": "grain-04-1@example.invalid"
+    },
+    "publishedOn": "2026-11-11"
+  },
+  {
+    "id": "zd-021",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 130,
+    "pricePerTonne": 14250,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия Ресурс»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-3",
+      "name": "Окская линия Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-05-3@example.invalid"
+    },
+    "publishedOn": "2026-11-11"
+  },
+  {
+    "id": "zd-022",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 10200,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, склад «Волжский сноп»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-1",
+      "name": "Волжский сноп",
+      "contactName": "Владимир",
+      "email": "grain-06-1@example.invalid"
+    },
+    "publishedOn": "2026-11-11"
+  },
+  {
+    "id": "zd-023",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 190,
+    "pricePerTonne": 24700,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, склад «Алтайский горизонт Торг»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-2",
+      "name": "Алтайский горизонт Торг",
+      "contactName": "Олег",
+      "email": "grain-07-2@example.invalid"
+    },
+    "publishedOn": "2026-11-10"
+  },
+  {
+    "id": "zd-024",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 23450,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-11-10"
+  },
+  {
+    "id": "zd-025",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 60,
+    "pricePerTonne": 12150,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-1",
+      "name": "Жигулёвский рубеж",
+      "contactName": "Анна",
+      "email": "grain-09-1@example.invalid"
+    },
+    "publishedOn": "2026-11-10"
+  },
+  {
+    "id": "zd-026",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 280,
+    "pricePerTonne": 11800,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-1",
+      "name": "Приуральский ток",
+      "contactName": "Павел",
+      "email": "grain-10-1@example.invalid"
+    },
+    "publishedOn": "2026-11-09"
+  },
+  {
+    "id": "zd-027",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 10400,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор Торг»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-2",
+      "name": "Камский вектор Торг",
+      "contactName": "Михаил",
+      "email": "grain-11-2@example.invalid"
+    },
+    "publishedOn": "2026-11-09"
+  },
+  {
+    "id": "zd-028",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 11500,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-1",
+      "name": "Обская равнина",
+      "contactName": "Михаил",
+      "email": "grain-12-1@example.invalid"
+    },
+    "publishedOn": "2026-11-09"
+  },
+  {
+    "id": "zd-029",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 60,
+    "pricePerTonne": 15150,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, пункт приёмки «Нижневолжский колос Ресурс»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-3",
+      "name": "Нижневолжский колос Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-13-3@example.invalid"
+    },
+    "publishedOn": "2026-11-08"
+  },
+  {
+    "id": "zd-030",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 14100,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, склад «Деснянская линия»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-1",
+      "name": "Деснянская линия",
+      "contactName": "Владимир",
+      "email": "grain-14-1@example.invalid"
+    },
+    "publishedOn": "2026-11-08"
+  },
+  {
+    "id": "zd-031",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 24700,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, склад «Кубанский створ Торг»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-2",
+      "name": "Кубанский створ Торг",
+      "contactName": "Павел",
+      "email": "grain-01-2@example.invalid"
+    },
+    "publishedOn": "2026-11-08"
+  },
+  {
+    "id": "zd-032",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 650,
+    "pricePerTonne": 13200,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, склад «Донской меридиан Торг»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "grain-02-2",
+      "name": "Донской меридиан Торг",
+      "contactName": "Вера",
+      "email": "grain-02-2@example.invalid"
+    },
+    "publishedOn": "2026-11-07"
+  },
+  {
+    "id": "zd-033",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 11200,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Предгорный поток Ресурс»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "grain-03-3",
+      "name": "Предгорный поток Ресурс",
+      "contactName": "Дина",
+      "email": "grain-03-3@example.invalid"
+    },
+    "publishedOn": "2026-11-07"
+  },
+  {
+    "id": "zd-034",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 950,
+    "pricePerTonne": 14250,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Лиски, пункт приёмки «Чернозёмный тракт Ресурс»",
+      "latitude": 50.981,
+      "longitude": 39.497
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-11-07"
+  },
+  {
+    "id": "zd-035",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 11000,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, склад «Окская линия Ресурс»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-3",
+      "name": "Окская линия Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-05-3@example.invalid"
+    },
+    "publishedOn": "2026-11-06"
+  },
+  {
+    "id": "zd-036",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 15600,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Балашов, склад «Волжский сноп Торг»",
+      "latitude": 51.548,
+      "longitude": 43.161
+    },
+    "participant": {
+      "id": "grain-06-2",
+      "name": "Волжский сноп Торг",
+      "contactName": "Лидия",
+      "email": "grain-06-2@example.invalid"
+    },
+    "publishedOn": "2026-11-06"
+  },
+  {
+    "id": "zd-037",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 14450,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, пункт приёмки «Алтайский горизонт Ресурс»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-3",
+      "name": "Алтайский горизонт Ресурс",
+      "contactName": "Анна",
+      "email": "grain-07-3@example.invalid"
+    },
+    "publishedOn": "2026-11-06"
+  },
+  {
+    "id": "zd-038",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 11100,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-1",
+      "name": "Иртышский вал",
+      "contactName": "Олег",
+      "email": "grain-08-1@example.invalid"
+    },
+    "publishedOn": "2026-11-05"
+  },
+  {
+    "id": "zd-039",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 190,
+    "pricePerTonne": 15700,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-1",
+      "name": "Жигулёвский рубеж",
+      "contactName": "Анна",
+      "email": "grain-09-1@example.invalid"
+    },
+    "publishedOn": "2026-11-05"
+  },
+  {
+    "id": "zd-040",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 500,
+    "pricePerTonne": 25250,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, пункт приёмки «Приуральский ток Ресурс»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-3",
+      "name": "Приуральский ток Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-10-3@example.invalid"
+    },
+    "publishedOn": "2026-11-05"
+  },
+  {
+    "id": "zd-041",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 10200,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор Ресурс»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-3",
+      "name": "Камский вектор Ресурс",
+      "contactName": "Дина",
+      "email": "grain-11-3@example.invalid"
+    },
+    "publishedOn": "2026-11-04"
+  },
+  {
+    "id": "zd-042",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 11750,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-1",
+      "name": "Обская равнина",
+      "contactName": "Михаил",
+      "email": "grain-12-1@example.invalid"
+    },
+    "publishedOn": "2026-11-04"
+  },
+  {
+    "id": "zd-043",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 350,
+    "pricePerTonne": 14500,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Торг»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-2",
+      "name": "Нижневолжский колос Торг",
+      "contactName": "Владимир",
+      "email": "grain-13-2@example.invalid"
+    },
+    "publishedOn": "2026-11-04"
+  },
+  {
+    "id": "zd-044",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 25000,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Торг»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-2",
+      "name": "Деснянская линия Торг",
+      "contactName": "Лидия",
+      "email": "grain-14-2@example.invalid"
+    },
+    "publishedOn": "2026-11-03"
+  },
+  {
+    "id": "zd-045",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 650,
+    "pricePerTonne": 16050,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, склад «Кубанский створ Ресурс»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-3",
+      "name": "Кубанский створ Ресурс",
+      "contactName": "Вера",
+      "email": "grain-01-3@example.invalid"
+    },
+    "publishedOn": "2026-11-03"
+  },
+  {
+    "id": "zd-046",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 23450,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, пункт приёмки «Донской меридиан Торг»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-2",
+      "name": "Донской меридиан Торг",
+      "contactName": "Вера",
+      "email": "grain-02-2@example.invalid"
+    },
+    "publishedOn": "2026-11-03"
+  },
+  {
+    "id": "zd-047",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 11900,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ставрополь, пункт приёмки «Предгорный поток Торг»",
+      "latitude": 45.05,
+      "longitude": 41.98
+    },
+    "participant": {
+      "id": "grain-03-2",
+      "name": "Предгорный поток Торг",
+      "contactName": "Михаил",
+      "email": "grain-03-2@example.invalid"
+    },
+    "publishedOn": "2026-11-02"
+  },
+  {
+    "id": "zd-048",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 14800,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Воронеж, пункт приёмки «Чернозёмный тракт Ресурс»",
+      "latitude": 51.6654,
+      "longitude": 39.1868
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-11-02"
+  },
+  {
+    "id": "zd-049",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 12250,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия Ресурс»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-3",
+      "name": "Окская линия Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-05-3@example.invalid"
+    },
+    "publishedOn": "2026-11-02"
+  },
+  {
+    "id": "zd-050",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 650,
+    "pricePerTonne": 12500,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, склад «Волжский сноп Торг»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-2",
+      "name": "Волжский сноп Торг",
+      "contactName": "Лидия",
+      "email": "grain-06-2@example.invalid"
+    },
+    "publishedOn": "2026-11-01"
+  },
+  {
+    "id": "zd-051",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 24550,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, пункт приёмки «Алтайский горизонт»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-1",
+      "name": "Алтайский горизонт",
+      "contactName": "Лидия",
+      "email": "grain-07-1@example.invalid"
+    },
+    "publishedOn": "2026-11-01"
+  },
+  {
+    "id": "zd-052",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 130,
+    "pricePerTonne": 15700,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-11-01"
+  },
+  {
+    "id": "zd-053",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 24900,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж Торг»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-2",
+      "name": "Жигулёвский рубеж Торг",
+      "contactName": "Павел",
+      "email": "grain-09-2@example.invalid"
+    },
+    "publishedOn": "2026-10-31"
+  },
+  {
+    "id": "zd-054",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 13750,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, пункт приёмки «Приуральский ток»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-1",
+      "name": "Приуральский ток",
+      "contactName": "Павел",
+      "email": "grain-10-1@example.invalid"
+    },
+    "publishedOn": "2026-10-31"
+  },
+  {
+    "id": "zd-055",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 14200,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, пункт приёмки «Камский вектор Ресурс»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-3",
+      "name": "Камский вектор Ресурс",
+      "contactName": "Дина",
+      "email": "grain-11-3@example.invalid"
+    },
+    "publishedOn": "2026-10-31"
+  },
+  {
+    "id": "zd-056",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 14200,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, пункт приёмки «Обская равнина Ресурс»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-3",
+      "name": "Обская равнина Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-12-3@example.invalid"
+    },
+    "publishedOn": "2026-10-30"
+  },
+  {
+    "id": "zd-057",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 11000,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-1",
+      "name": "Нижневолжский колос",
+      "contactName": "Дина",
+      "email": "grain-13-1@example.invalid"
+    },
+    "publishedOn": "2026-10-30"
+  },
+  {
+    "id": "zd-058",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 90,
+    "pricePerTonne": 15000,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Торг»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-2",
+      "name": "Деснянская линия Торг",
+      "contactName": "Лидия",
+      "email": "grain-14-2@example.invalid"
+    },
+    "publishedOn": "2026-10-30"
+  },
+  {
+    "id": "zd-059",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 350,
+    "pricePerTonne": 15000,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Брюховецкая, склад «Кубанский створ»",
+      "latitude": 45.807,
+      "longitude": 38.997
+    },
+    "participant": {
+      "id": "grain-01-1",
+      "name": "Кубанский створ",
+      "contactName": "Анна",
+      "email": "grain-01-1@example.invalid"
+    },
+    "publishedOn": "2026-10-29"
+  },
+  {
+    "id": "zd-060",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 25450,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, склад «Донской меридиан»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-10-29"
+  },
+  {
+    "id": "zd-061",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 170,
+    "pricePerTonne": 14900,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ставрополь, пункт приёмки «Предгорный поток»",
+      "latitude": 45.05,
+      "longitude": 41.98
+    },
+    "participant": {
+      "id": "grain-03-1",
+      "name": "Предгорный поток",
+      "contactName": "Вера",
+      "email": "grain-03-1@example.invalid"
+    },
+    "publishedOn": "2026-10-29"
+  },
+  {
+    "id": "zd-062",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 11800,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Воронеж, склад «Чернозёмный тракт Ресурс»",
+      "latitude": 51.6654,
+      "longitude": 39.1868
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-10-28"
+  },
+  {
+    "id": "zd-063",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 170,
+    "pricePerTonne": 16650,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия Торг»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-2",
+      "name": "Окская линия Торг",
+      "contactName": "Владимир",
+      "email": "grain-05-2@example.invalid"
+    },
+    "publishedOn": "2026-10-28"
+  },
+  {
+    "id": "zd-064",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 10750,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, пункт приёмки «Волжский сноп Ресурс»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-3",
+      "name": "Волжский сноп Ресурс",
+      "contactName": "Олег",
+      "email": "grain-06-3@example.invalid"
+    },
+    "publishedOn": "2026-10-28"
+  },
+  {
+    "id": "zd-065",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 23900,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Алейск, склад «Алтайский горизонт»",
+      "latitude": 52.493,
+      "longitude": 82.78
+    },
+    "participant": {
+      "id": "grain-07-1",
+      "name": "Алтайский горизонт",
+      "contactName": "Лидия",
+      "email": "grain-07-1@example.invalid"
+    },
+    "publishedOn": "2026-10-27"
+  },
+  {
+    "id": "zd-066",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 280,
+    "pricePerTonne": 14300,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, склад «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-10-27"
+  },
+  {
+    "id": "zd-067",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 13950,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, пункт приёмки «Жигулёвский рубеж Торг»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-2",
+      "name": "Жигулёвский рубеж Торг",
+      "contactName": "Павел",
+      "email": "grain-09-2@example.invalid"
+    },
+    "publishedOn": "2026-10-27"
+  },
+  {
+    "id": "zd-068",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 11300,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-10-26"
+  },
+  {
+    "id": "zd-069",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 240,
+    "pricePerTonne": 11350,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, пункт приёмки «Камский вектор»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-1",
+      "name": "Камский вектор",
+      "contactName": "Вера",
+      "email": "grain-11-1@example.invalid"
+    },
+    "publishedOn": "2026-10-26"
+  },
+  {
+    "id": "zd-070",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 190,
+    "pricePerTonne": 14050,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, пункт приёмки «Обская равнина Ресурс»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-3",
+      "name": "Обская равнина Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-12-3@example.invalid"
+    },
+    "publishedOn": "2026-10-26"
+  },
+  {
+    "id": "zd-071",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 11000,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Торг»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-2",
+      "name": "Нижневолжский колос Торг",
+      "contactName": "Владимир",
+      "email": "grain-13-2@example.invalid"
+    },
+    "publishedOn": "2026-10-25"
+  },
+  {
+    "id": "zd-072",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 190,
+    "pricePerTonne": 13950,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Торг»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-2",
+      "name": "Деснянская линия Торг",
+      "contactName": "Лидия",
+      "email": "grain-14-2@example.invalid"
+    },
+    "publishedOn": "2026-10-25"
+  },
+  {
+    "id": "zd-073",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 200,
+    "pricePerTonne": 11950,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Тихорецк, пункт приёмки «Кубанский створ»",
+      "latitude": 45.855,
+      "longitude": 40.121
+    },
+    "participant": {
+      "id": "grain-01-1",
+      "name": "Кубанский створ",
+      "contactName": "Анна",
+      "email": "grain-01-1@example.invalid"
+    },
+    "publishedOn": "2026-10-25"
+  },
+  {
+    "id": "zd-074",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 130,
+    "pricePerTonne": 13600,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, склад «Донской меридиан Ресурс»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "grain-02-3",
+      "name": "Донской меридиан Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-02-3@example.invalid"
+    },
+    "publishedOn": "2026-10-24"
+  },
+  {
+    "id": "zd-075",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 15200,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Предгорный поток Ресурс»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "grain-03-3",
+      "name": "Предгорный поток Ресурс",
+      "contactName": "Дина",
+      "email": "grain-03-3@example.invalid"
+    },
+    "publishedOn": "2026-10-24"
+  },
+  {
+    "id": "zd-076",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 500,
+    "pricePerTonne": 11300,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Чернозёмный тракт Торг»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "grain-04-2",
+      "name": "Чернозёмный тракт Торг",
+      "contactName": "Дина",
+      "email": "grain-04-2@example.invalid"
+    },
+    "publishedOn": "2026-10-24"
+  },
+  {
+    "id": "zd-077",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 24450,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия Торг»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-2",
+      "name": "Окская линия Торг",
+      "contactName": "Владимир",
+      "email": "grain-05-2@example.invalid"
+    },
+    "publishedOn": "2026-10-23"
+  },
+  {
+    "id": "zd-078",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 10550,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, пункт приёмки «Волжский сноп Торг»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-2",
+      "name": "Волжский сноп Торг",
+      "contactName": "Лидия",
+      "email": "grain-06-2@example.invalid"
+    },
+    "publishedOn": "2026-10-23"
+  },
+  {
+    "id": "zd-079",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 13500,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, склад «Алтайский горизонт Торг»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-2",
+      "name": "Алтайский горизонт Торг",
+      "contactName": "Олег",
+      "email": "grain-07-2@example.invalid"
+    },
+    "publishedOn": "2026-10-23"
+  },
+  {
+    "id": "zd-080",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 24450,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-10-22"
+  },
+  {
+    "id": "zd-081",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 420,
+    "pricePerTonne": 15450,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж Торг»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-2",
+      "name": "Жигулёвский рубеж Торг",
+      "contactName": "Павел",
+      "email": "grain-09-2@example.invalid"
+    },
+    "publishedOn": "2026-10-22"
+  },
+  {
+    "id": "zd-082",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 800,
+    "pricePerTonne": 14300,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-10-22"
+  },
+  {
+    "id": "zd-083",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 14200,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-1",
+      "name": "Камский вектор",
+      "contactName": "Вера",
+      "email": "grain-11-1@example.invalid"
+    },
+    "publishedOn": "2026-10-21"
+  },
+  {
+    "id": "zd-084",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 190,
+    "pricePerTonne": 13750,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, пункт приёмки «Обская равнина Ресурс»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-3",
+      "name": "Обская равнина Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-12-3@example.invalid"
+    },
+    "publishedOn": "2026-10-21"
+  },
+  {
+    "id": "zd-085",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 500,
+    "pricePerTonne": 13550,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Торг»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-2",
+      "name": "Нижневолжский колос Торг",
+      "contactName": "Владимир",
+      "email": "grain-13-2@example.invalid"
+    },
+    "publishedOn": "2026-10-21"
+  },
+  {
+    "id": "zd-086",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 420,
+    "pricePerTonne": 12700,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, склад «Деснянская линия»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-1",
+      "name": "Деснянская линия",
+      "contactName": "Владимир",
+      "email": "grain-14-1@example.invalid"
+    },
+    "publishedOn": "2026-10-20"
+  },
+  {
+    "id": "zd-087",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 130,
+    "pricePerTonne": 15450,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Брюховецкая, склад «Кубанский створ Торг»",
+      "latitude": 45.807,
+      "longitude": 38.997
+    },
+    "participant": {
+      "id": "grain-01-2",
+      "name": "Кубанский створ Торг",
+      "contactName": "Павел",
+      "email": "grain-01-2@example.invalid"
+    },
+    "publishedOn": "2026-10-20"
+  },
+  {
+    "id": "zd-088",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 15600,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, склад «Донской меридиан»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-10-20"
+  },
+  {
+    "id": "zd-089",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 90,
+    "pricePerTonne": 15450,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Светлоград, пункт приёмки «Предгорный поток Торг»",
+      "latitude": 45.33,
+      "longitude": 42.852
+    },
+    "participant": {
+      "id": "grain-03-2",
+      "name": "Предгорный поток Торг",
+      "contactName": "Михаил",
+      "email": "grain-03-2@example.invalid"
+    },
+    "publishedOn": "2026-10-19"
+  },
+  {
+    "id": "zd-090",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 950,
+    "pricePerTonne": 12200,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Чернозёмный тракт»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "grain-04-1",
+      "name": "Чернозёмный тракт",
+      "contactName": "Михаил",
+      "email": "grain-04-1@example.invalid"
+    },
+    "publishedOn": "2026-10-19"
+  },
+  {
+    "id": "zd-091",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 90,
+    "pricePerTonne": 15000,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, склад «Окская линия»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-1",
+      "name": "Окская линия",
+      "contactName": "Дина",
+      "email": "grain-05-1@example.invalid"
+    },
+    "publishedOn": "2026-10-19"
+  },
+  {
+    "id": "zd-092",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 14100,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Балашов, склад «Волжский сноп Ресурс»",
+      "latitude": 51.548,
+      "longitude": 43.161
+    },
+    "participant": {
+      "id": "grain-06-3",
+      "name": "Волжский сноп Ресурс",
+      "contactName": "Олег",
+      "email": "grain-06-3@example.invalid"
+    },
+    "publishedOn": "2026-10-18"
+  },
+  {
+    "id": "zd-093",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 950,
+    "pricePerTonne": 16400,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, склад «Алтайский горизонт Торг»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-2",
+      "name": "Алтайский горизонт Торг",
+      "contactName": "Олег",
+      "email": "grain-07-2@example.invalid"
+    },
+    "publishedOn": "2026-10-18"
+  },
+  {
+    "id": "zd-094",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 650,
+    "pricePerTonne": 14300,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-1",
+      "name": "Иртышский вал",
+      "contactName": "Олег",
+      "email": "grain-08-1@example.invalid"
+    },
+    "publishedOn": "2026-10-18"
+  },
+  {
+    "id": "zd-095",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 24750,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, пункт приёмки «Жигулёвский рубеж»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-1",
+      "name": "Жигулёвский рубеж",
+      "contactName": "Анна",
+      "email": "grain-09-1@example.invalid"
+    },
+    "publishedOn": "2026-10-17"
+  },
+  {
+    "id": "zd-096",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 14400,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-10-17"
+  },
+  {
+    "id": "zd-097",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 25000,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, пункт приёмки «Камский вектор Ресурс»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-3",
+      "name": "Камский вектор Ресурс",
+      "contactName": "Дина",
+      "email": "grain-11-3@example.invalid"
+    },
+    "publishedOn": "2026-10-17"
+  },
+  {
+    "id": "zd-098",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 190,
+    "pricePerTonne": 12200,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-1",
+      "name": "Обская равнина",
+      "contactName": "Михаил",
+      "email": "grain-12-1@example.invalid"
+    },
+    "publishedOn": "2026-10-16"
+  },
+  {
+    "id": "zd-099",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 10400,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Ресурс»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-3",
+      "name": "Нижневолжский колос Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-13-3@example.invalid"
+    },
+    "publishedOn": "2026-10-16"
+  },
+  {
+    "id": "zd-100",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 24300,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, склад «Деснянская линия Ресурс»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-3",
+      "name": "Деснянская линия Ресурс",
+      "contactName": "Олег",
+      "email": "grain-14-3@example.invalid"
+    },
+    "publishedOn": "2026-10-16"
+  },
+  {
+    "id": "zd-101",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 13100,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "ст. Брюховецкая, склад «Кубанский створ Торг»",
+      "latitude": 45.807,
+      "longitude": 38.997
+    },
+    "participant": {
+      "id": "grain-01-2",
+      "name": "Кубанский створ Торг",
+      "contactName": "Павел",
+      "email": "grain-01-2@example.invalid"
+    },
+    "publishedOn": "2026-10-15"
+  },
+  {
+    "id": "zd-102",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 25250,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, пункт приёмки «Донской меридиан»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-10-15"
+  },
+  {
+    "id": "zd-103",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 60,
+    "pricePerTonne": 12350,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Предгорный поток Ресурс»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "grain-03-3",
+      "name": "Предгорный поток Ресурс",
+      "contactName": "Дина",
+      "email": "grain-03-3@example.invalid"
+    },
+    "publishedOn": "2026-10-15"
+  },
+  {
+    "id": "zd-104",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 650,
+    "pricePerTonne": 12500,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Воронеж, пункт приёмки «Чернозёмный тракт Ресурс»",
+      "latitude": 51.6654,
+      "longitude": 39.1868
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-10-14"
+  },
+  {
+    "id": "zd-105",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 10850,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, пункт приёмки «Окская линия Торг»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-2",
+      "name": "Окская линия Торг",
+      "contactName": "Владимир",
+      "email": "grain-05-2@example.invalid"
+    },
+    "publishedOn": "2026-10-14"
+  },
+  {
+    "id": "zd-106",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 170,
+    "pricePerTonne": 13850,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, пункт приёмки «Волжский сноп Торг»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-2",
+      "name": "Волжский сноп Торг",
+      "contactName": "Лидия",
+      "email": "grain-06-2@example.invalid"
+    },
+    "publishedOn": "2026-10-14"
+  },
+  {
+    "id": "zd-107",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 13150,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, пункт приёмки «Алтайский горизонт Ресурс»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-3",
+      "name": "Алтайский горизонт Ресурс",
+      "contactName": "Анна",
+      "email": "grain-07-3@example.invalid"
+    },
+    "publishedOn": "2026-10-13"
+  },
+  {
+    "id": "zd-108",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 11550,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, склад «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-10-13"
+  },
+  {
+    "id": "zd-109",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 500,
+    "pricePerTonne": 10550,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, пункт приёмки «Жигулёвский рубеж Торг»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-2",
+      "name": "Жигулёвский рубеж Торг",
+      "contactName": "Павел",
+      "email": "grain-09-2@example.invalid"
+    },
+    "publishedOn": "2026-10-13"
+  },
+  {
+    "id": "zd-110",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 23850,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, пункт приёмки «Приуральский ток Ресурс»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-3",
+      "name": "Приуральский ток Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-10-3@example.invalid"
+    },
+    "publishedOn": "2026-10-12"
+  },
+  {
+    "id": "zd-111",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 14650,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-1",
+      "name": "Камский вектор",
+      "contactName": "Вера",
+      "email": "grain-11-1@example.invalid"
+    },
+    "publishedOn": "2026-10-12"
+  },
+  {
+    "id": "zd-112",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 650,
+    "pricePerTonne": 12950,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина Ресурс»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-3",
+      "name": "Обская равнина Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-12-3@example.invalid"
+    },
+    "publishedOn": "2026-10-12"
+  },
+  {
+    "id": "zd-113",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 14800,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, пункт приёмки «Нижневолжский колос Ресурс»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-3",
+      "name": "Нижневолжский колос Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-13-3@example.invalid"
+    },
+    "publishedOn": "2026-10-11"
+  },
+  {
+    "id": "zd-114",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 650,
+    "pricePerTonne": 14300,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, склад «Деснянская линия»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-1",
+      "name": "Деснянская линия",
+      "contactName": "Владимир",
+      "email": "grain-14-1@example.invalid"
+    },
+    "publishedOn": "2026-10-11"
+  },
+  {
+    "id": "zd-115",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 16650,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, пункт приёмки «Кубанский створ Торг»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-2",
+      "name": "Кубанский створ Торг",
+      "contactName": "Павел",
+      "email": "grain-01-2@example.invalid"
+    },
+    "publishedOn": "2026-10-11"
+  },
+  {
+    "id": "zd-116",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 11750,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, склад «Донской меридиан Ресурс»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "grain-02-3",
+      "name": "Донской меридиан Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-02-3@example.invalid"
+    },
+    "publishedOn": "2026-10-10"
+  },
+  {
+    "id": "zd-117",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 11900,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Светлоград, пункт приёмки «Предгорный поток»",
+      "latitude": 45.33,
+      "longitude": 42.852
+    },
+    "participant": {
+      "id": "grain-03-1",
+      "name": "Предгорный поток",
+      "contactName": "Вера",
+      "email": "grain-03-1@example.invalid"
+    },
+    "publishedOn": "2026-10-10"
+  },
+  {
+    "id": "zd-118",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 11300,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Чернозёмный тракт»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "grain-04-1",
+      "name": "Чернозёмный тракт",
+      "contactName": "Михаил",
+      "email": "grain-04-1@example.invalid"
+    },
+    "publishedOn": "2026-10-10"
+  },
+  {
+    "id": "zd-119",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 280,
+    "pricePerTonne": 12050,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-1",
+      "name": "Окская линия",
+      "contactName": "Дина",
+      "email": "grain-05-1@example.invalid"
+    },
+    "publishedOn": "2026-10-09"
+  },
+  {
+    "id": "zd-120",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 170,
+    "pricePerTonne": 15900,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Балашов, склад «Волжский сноп»",
+      "latitude": 51.548,
+      "longitude": 43.161
+    },
+    "participant": {
+      "id": "grain-06-1",
+      "name": "Волжский сноп",
+      "contactName": "Владимир",
+      "email": "grain-06-1@example.invalid"
+    },
+    "publishedOn": "2026-10-09"
+  },
+  {
+    "id": "zd-121",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 9950,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, пункт приёмки «Алтайский горизонт»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-1",
+      "name": "Алтайский горизонт",
+      "contactName": "Лидия",
+      "email": "grain-07-1@example.invalid"
+    },
+    "publishedOn": "2026-10-09"
+  },
+  {
+    "id": "zd-122",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 24550,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал Ресурс»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-3",
+      "name": "Иртышский вал Ресурс",
+      "contactName": "Павел",
+      "email": "grain-08-3@example.invalid"
+    },
+    "publishedOn": "2026-10-08"
+  },
+  {
+    "id": "zd-123",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 9750,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, пункт приёмки «Жигулёвский рубеж Торг»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-2",
+      "name": "Жигулёвский рубеж Торг",
+      "contactName": "Павел",
+      "email": "grain-09-2@example.invalid"
+    },
+    "publishedOn": "2026-10-08"
+  },
+  {
+    "id": "zd-124",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 280,
+    "pricePerTonne": 11000,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Ресурс»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-3",
+      "name": "Приуральский ток Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-10-3@example.invalid"
+    },
+    "publishedOn": "2026-10-08"
+  },
+  {
+    "id": "zd-125",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 12400,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор Ресурс»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-3",
+      "name": "Камский вектор Ресурс",
+      "contactName": "Дина",
+      "email": "grain-11-3@example.invalid"
+    },
+    "publishedOn": "2026-10-07"
+  },
+  {
+    "id": "zd-126",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 60,
+    "pricePerTonne": 24700,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина Торг»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-2",
+      "name": "Обская равнина Торг",
+      "contactName": "Дина",
+      "email": "grain-12-2@example.invalid"
+    },
+    "publishedOn": "2026-10-07"
+  },
+  {
+    "id": "zd-127",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 11900,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, пункт приёмки «Нижневолжский колос Ресурс»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-3",
+      "name": "Нижневолжский колос Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-13-3@example.invalid"
+    },
+    "publishedOn": "2026-10-07"
+  },
+  {
+    "id": "zd-128",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 280,
+    "pricePerTonne": 12350,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, склад «Деснянская линия»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-1",
+      "name": "Деснянская линия",
+      "contactName": "Владимир",
+      "email": "grain-14-1@example.invalid"
+    },
+    "publishedOn": "2026-10-06"
+  },
+  {
+    "id": "zd-129",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 15150,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Тихорецк, пункт приёмки «Кубанский створ»",
+      "latitude": 45.855,
+      "longitude": 40.121
+    },
+    "participant": {
+      "id": "grain-01-1",
+      "name": "Кубанский створ",
+      "contactName": "Анна",
+      "email": "grain-01-1@example.invalid"
+    },
+    "publishedOn": "2026-10-06"
+  },
+  {
+    "id": "zd-130",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 10550,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, пункт приёмки «Донской меридиан»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-10-06"
+  },
+  {
+    "id": "zd-131",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 190,
+    "pricePerTonne": 14750,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Светлоград, пункт приёмки «Предгорный поток»",
+      "latitude": 45.33,
+      "longitude": 42.852
+    },
+    "participant": {
+      "id": "grain-03-1",
+      "name": "Предгорный поток",
+      "contactName": "Вера",
+      "email": "grain-03-1@example.invalid"
+    },
+    "publishedOn": "2026-10-05"
+  },
+  {
+    "id": "zd-132",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 11300,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Чернозёмный тракт Ресурс»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-10-05"
+  },
+  {
+    "id": "zd-133",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 200,
+    "pricePerTonne": 15000,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, склад «Окская линия Торг»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-2",
+      "name": "Окская линия Торг",
+      "contactName": "Владимир",
+      "email": "grain-05-2@example.invalid"
+    },
+    "publishedOn": "2026-10-05"
+  },
+  {
+    "id": "zd-134",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 800,
+    "pricePerTonne": 13200,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Балашов, склад «Волжский сноп Ресурс»",
+      "latitude": 51.548,
+      "longitude": 43.161
+    },
+    "participant": {
+      "id": "grain-06-3",
+      "name": "Волжский сноп Ресурс",
+      "contactName": "Олег",
+      "email": "grain-06-3@example.invalid"
+    },
+    "publishedOn": "2026-10-04"
+  },
+  {
+    "id": "zd-135",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 650,
+    "pricePerTonne": 23900,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Алейск, склад «Алтайский горизонт Ресурс»",
+      "latitude": 52.493,
+      "longitude": 82.78
+    },
+    "participant": {
+      "id": "grain-07-3",
+      "name": "Алтайский горизонт Ресурс",
+      "contactName": "Анна",
+      "email": "grain-07-3@example.invalid"
+    },
+    "publishedOn": "2026-10-04"
+  },
+  {
+    "id": "zd-136",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 24550,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-10-04"
+  },
+  {
+    "id": "zd-137",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 16400,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж Ресурс»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-3",
+      "name": "Жигулёвский рубеж Ресурс",
+      "contactName": "Вера",
+      "email": "grain-09-3@example.invalid"
+    },
+    "publishedOn": "2026-10-03"
+  },
+  {
+    "id": "zd-138",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 200,
+    "pricePerTonne": 14600,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-10-03"
+  },
+  {
+    "id": "zd-139",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 14250,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, пункт приёмки «Камский вектор»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-1",
+      "name": "Камский вектор",
+      "contactName": "Вера",
+      "email": "grain-11-1@example.invalid"
+    },
+    "publishedOn": "2026-10-03"
+  },
+  {
+    "id": "zd-140",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 90,
+    "pricePerTonne": 11800,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-1",
+      "name": "Обская равнина",
+      "contactName": "Михаил",
+      "email": "grain-12-1@example.invalid"
+    },
+    "publishedOn": "2026-10-02"
+  },
+  {
+    "id": "zd-141",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 11800,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Торг»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-2",
+      "name": "Нижневолжский колос Торг",
+      "contactName": "Владимир",
+      "email": "grain-13-2@example.invalid"
+    },
+    "publishedOn": "2026-10-02"
+  },
+  {
+    "id": "zd-142",
+    "type": "buy",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 10850,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Торг»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-2",
+      "name": "Деснянская линия Торг",
+      "contactName": "Лидия",
+      "email": "grain-14-2@example.invalid"
+    },
+    "publishedOn": "2026-10-02"
+  },
+  {
+    "id": "zd-143",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 15600,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, склад «Кубанский створ Ресурс»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-3",
+      "name": "Кубанский створ Ресурс",
+      "contactName": "Вера",
+      "email": "grain-01-3@example.invalid"
+    },
+    "publishedOn": "2026-10-01"
+  },
+  {
+    "id": "zd-144",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 350,
+    "pricePerTonne": 14200,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, склад «Донской меридиан Ресурс»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-3",
+      "name": "Донской меридиан Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-02-3@example.invalid"
+    },
+    "publishedOn": "2026-10-01"
+  },
+  {
+    "id": "zd-145",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 26050,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Предгорный поток»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "grain-03-1",
+      "name": "Предгорный поток",
+      "contactName": "Вера",
+      "email": "grain-03-1@example.invalid"
+    },
+    "publishedOn": "2026-10-01"
+  },
+  {
+    "id": "zd-146",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 25700,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Воронеж, склад «Чернозёмный тракт»",
+      "latitude": 51.6654,
+      "longitude": 39.1868
+    },
+    "participant": {
+      "id": "grain-04-1",
+      "name": "Чернозёмный тракт",
+      "contactName": "Михаил",
+      "email": "grain-04-1@example.invalid"
+    },
+    "publishedOn": "2026-09-30"
+  },
+  {
+    "id": "zd-147",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 190,
+    "pricePerTonne": 13550,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, пункт приёмки «Окская линия»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-1",
+      "name": "Окская линия",
+      "contactName": "Дина",
+      "email": "grain-05-1@example.invalid"
+    },
+    "publishedOn": "2026-09-30"
+  },
+  {
+    "id": "zd-148",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 420,
+    "pricePerTonne": 14200,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, склад «Волжский сноп Ресурс»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-3",
+      "name": "Волжский сноп Ресурс",
+      "contactName": "Олег",
+      "email": "grain-06-3@example.invalid"
+    },
+    "publishedOn": "2026-09-30"
+  },
+  {
+    "id": "zd-149",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 13100,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Алейск, склад «Алтайский горизонт»",
+      "latitude": 52.493,
+      "longitude": 82.78
+    },
+    "participant": {
+      "id": "grain-07-1",
+      "name": "Алтайский горизонт",
+      "contactName": "Лидия",
+      "email": "grain-07-1@example.invalid"
+    },
+    "publishedOn": "2026-09-29"
+  },
+  {
+    "id": "zd-150",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 90,
+    "pricePerTonne": 12500,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, склад «Иртышский вал Торг»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-2",
+      "name": "Иртышский вал Торг",
+      "contactName": "Анна",
+      "email": "grain-08-2@example.invalid"
+    },
+    "publishedOn": "2026-09-29"
+  },
+  {
+    "id": "zd-151",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 240,
+    "pricePerTonne": 25000,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, пункт приёмки «Жигулёвский рубеж Ресурс»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-3",
+      "name": "Жигулёвский рубеж Ресурс",
+      "contactName": "Вера",
+      "email": "grain-09-3@example.invalid"
+    },
+    "publishedOn": "2026-09-29"
+  },
+  {
+    "id": "zd-152",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 11300,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Ресурс»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-3",
+      "name": "Приуральский ток Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-10-3@example.invalid"
+    },
+    "publishedOn": "2026-09-28"
+  },
+  {
+    "id": "zd-153",
+    "type": "sell",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 60,
+    "pricePerTonne": 11200,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, склад «Камский вектор Торг»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-2",
+      "name": "Камский вектор Торг",
+      "contactName": "Михаил",
+      "email": "grain-11-2@example.invalid"
+    },
+    "publishedOn": "2026-09-28"
+  },
+  {
+    "id": "zd-154",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 15700,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина Торг»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-2",
+      "name": "Обская равнина Торг",
+      "contactName": "Дина",
+      "email": "grain-12-2@example.invalid"
+    },
+    "publishedOn": "2026-09-28"
+  },
+  {
+    "id": "zd-155",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 11000,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, склад «Нижневолжский колос Ресурс»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-3",
+      "name": "Нижневолжский колос Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-13-3@example.invalid"
+    },
+    "publishedOn": "2026-09-27"
+  },
+  {
+    "id": "zd-156",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 1200,
+    "pricePerTonne": 14950,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Ресурс»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-3",
+      "name": "Деснянская линия Ресурс",
+      "contactName": "Олег",
+      "email": "grain-14-3@example.invalid"
+    },
+    "publishedOn": "2026-09-27"
+  },
+  {
+    "id": "zd-157",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 190,
+    "pricePerTonne": 24300,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, склад «Кубанский створ»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-1",
+      "name": "Кубанский створ",
+      "contactName": "Анна",
+      "email": "grain-01-1@example.invalid"
+    },
+    "publishedOn": "2026-09-27"
+  },
+  {
+    "id": "zd-158",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 13500,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Сальск, склад «Донской меридиан»",
+      "latitude": 46.474,
+      "longitude": 41.541
+    },
+    "participant": {
+      "id": "grain-02-1",
+      "name": "Донской меридиан",
+      "contactName": "Павел",
+      "email": "grain-02-1@example.invalid"
+    },
+    "publishedOn": "2026-09-26"
+  },
+  {
+    "id": "zd-159",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 14200,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ставрополь, склад «Предгорный поток Торг»",
+      "latitude": 45.05,
+      "longitude": 41.98
+    },
+    "participant": {
+      "id": "grain-03-2",
+      "name": "Предгорный поток Торг",
+      "contactName": "Михаил",
+      "email": "grain-03-2@example.invalid"
+    },
+    "publishedOn": "2026-09-26"
+  },
+  {
+    "id": "zd-160",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 950,
+    "pricePerTonne": 14400,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Бобров, склад «Чернозёмный тракт Ресурс»",
+      "latitude": 51.095,
+      "longitude": 40.033
+    },
+    "participant": {
+      "id": "grain-04-3",
+      "name": "Чернозёмный тракт Ресурс",
+      "contactName": "Владимир",
+      "email": "grain-04-3@example.invalid"
+    },
+    "publishedOn": "2026-09-26"
+  },
+  {
+    "id": "zd-161",
+    "type": "sell",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 350,
+    "pricePerTonne": 25200,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Рязань, склад «Окская линия»",
+      "latitude": 54.62,
+      "longitude": 39.72
+    },
+    "participant": {
+      "id": "grain-05-1",
+      "name": "Окская линия",
+      "contactName": "Дина",
+      "email": "grain-05-1@example.invalid"
+    },
+    "publishedOn": "2026-09-25"
+  },
+  {
+    "id": "zd-162",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 130,
+    "pricePerTonne": 11400,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, склад «Волжский сноп»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-1",
+      "name": "Волжский сноп",
+      "contactName": "Владимир",
+      "email": "grain-06-1@example.invalid"
+    },
+    "publishedOn": "2026-09-25"
+  },
+  {
+    "id": "zd-163",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 12500,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, склад «Алтайский горизонт»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-1",
+      "name": "Алтайский горизонт",
+      "contactName": "Лидия",
+      "email": "grain-07-1@example.invalid"
+    },
+    "publishedOn": "2026-09-25"
+  },
+  {
+    "id": "zd-164",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 24550,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, пункт приёмки «Иртышский вал»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-1",
+      "name": "Иртышский вал",
+      "contactName": "Олег",
+      "email": "grain-08-1@example.invalid"
+    },
+    "publishedOn": "2026-09-24"
+  },
+  {
+    "id": "zd-165",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 280,
+    "pricePerTonne": 13550,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж Ресурс»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-3",
+      "name": "Жигулёвский рубеж Ресурс",
+      "contactName": "Вера",
+      "email": "grain-09-3@example.invalid"
+    },
+    "publishedOn": "2026-09-24"
+  },
+  {
+    "id": "zd-166",
+    "type": "buy",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 170,
+    "pricePerTonne": 15150,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, пункт приёмки «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-09-24"
+  },
+  {
+    "id": "zd-167",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 800,
+    "pricePerTonne": 11550,
+    "region": "Республика Татарстан",
+    "location": {
+      "address": "г. Казань, пункт приёмки «Камский вектор Ресурс»",
+      "latitude": 55.7519,
+      "longitude": 49.1244
+    },
+    "participant": {
+      "id": "grain-11-3",
+      "name": "Камский вектор Ресурс",
+      "contactName": "Дина",
+      "email": "grain-11-3@example.invalid"
+    },
+    "publishedOn": "2026-09-23"
+  },
+  {
+    "id": "zd-168",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 190,
+    "pricePerTonne": 14900,
+    "region": "Новосибирская область",
+    "location": {
+      "address": "г. Новосибирск, склад «Обская равнина»",
+      "latitude": 55.0319,
+      "longitude": 82.9581
+    },
+    "participant": {
+      "id": "grain-12-1",
+      "name": "Обская равнина",
+      "contactName": "Михаил",
+      "email": "grain-12-1@example.invalid"
+    },
+    "publishedOn": "2026-09-23"
+  },
+  {
+    "id": "zd-169",
+    "type": "buy",
+    "crop": "Пшеница",
+    "grade": "5",
+    "volumeTonnes": 130,
+    "pricePerTonne": 14050,
+    "region": "Волгоградская область",
+    "location": {
+      "address": "г. Волгоград, пункт приёмки «Нижневолжский колос»",
+      "latitude": 48.712,
+      "longitude": 44.498
+    },
+    "participant": {
+      "id": "grain-13-1",
+      "name": "Нижневолжский колос",
+      "contactName": "Дина",
+      "email": "grain-13-1@example.invalid"
+    },
+    "publishedOn": "2026-09-23"
+  },
+  {
+    "id": "zd-170",
+    "type": "buy",
+    "crop": "Гречиха",
+    "grade": null,
+    "volumeTonnes": 1200,
+    "pricePerTonne": 25000,
+    "region": "Брянская область",
+    "location": {
+      "address": "г. Брянск, пункт приёмки «Деснянская линия Ресурс»",
+      "latitude": 53.26,
+      "longitude": 34.43
+    },
+    "participant": {
+      "id": "grain-14-3",
+      "name": "Деснянская линия Ресурс",
+      "contactName": "Олег",
+      "email": "grain-14-3@example.invalid"
+    },
+    "publishedOn": "2026-09-22"
+  },
+  {
+    "id": "zd-171",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 170,
+    "pricePerTonne": 16400,
+    "region": "Краснодарский край",
+    "location": {
+      "address": "г. Краснодар, склад «Кубанский створ»",
+      "latitude": 45.02,
+      "longitude": 39
+    },
+    "participant": {
+      "id": "grain-01-1",
+      "name": "Кубанский створ",
+      "contactName": "Анна",
+      "email": "grain-01-1@example.invalid"
+    },
+    "publishedOn": "2026-09-22"
+  },
+  {
+    "id": "zd-172",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 90,
+    "pricePerTonne": 11550,
+    "region": "Ростовская область",
+    "location": {
+      "address": "г. Ростов-на-Дону, пункт приёмки «Донской меридиан Ресурс»",
+      "latitude": 47.2366,
+      "longitude": 39.7107
+    },
+    "participant": {
+      "id": "grain-02-3",
+      "name": "Донской меридиан Ресурс",
+      "contactName": "Михаил",
+      "email": "grain-02-3@example.invalid"
+    },
+    "publishedOn": "2026-09-22"
+  },
+  {
+    "id": "zd-173",
+    "type": "sell",
+    "crop": "Рожь",
+    "grade": null,
+    "volumeTonnes": 200,
+    "pricePerTonne": 10000,
+    "region": "Ставропольский край",
+    "location": {
+      "address": "г. Ипатово, склад «Предгорный поток Торг»",
+      "latitude": 45.718,
+      "longitude": 42.901
+    },
+    "participant": {
+      "id": "grain-03-2",
+      "name": "Предгорный поток Торг",
+      "contactName": "Михаил",
+      "email": "grain-03-2@example.invalid"
+    },
+    "publishedOn": "2026-09-21"
+  },
+  {
+    "id": "zd-174",
+    "type": "buy",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 90,
+    "pricePerTonne": 10950,
+    "region": "Воронежская область",
+    "location": {
+      "address": "г. Лиски, пункт приёмки «Чернозёмный тракт Торг»",
+      "latitude": 50.981,
+      "longitude": 39.497
+    },
+    "participant": {
+      "id": "grain-04-2",
+      "name": "Чернозёмный тракт Торг",
+      "contactName": "Дина",
+      "email": "grain-04-2@example.invalid"
+    },
+    "publishedOn": "2026-09-21"
+  },
+  {
+    "id": "zd-175",
+    "type": "buy",
+    "crop": "Овёс",
+    "grade": null,
+    "volumeTonnes": 420,
+    "pricePerTonne": 10850,
+    "region": "Рязанская область",
+    "location": {
+      "address": "г. Скопин, пункт приёмки «Окская линия Ресурс»",
+      "latitude": 53.824,
+      "longitude": 39.549
+    },
+    "participant": {
+      "id": "grain-05-3",
+      "name": "Окская линия Ресурс",
+      "contactName": "Лидия",
+      "email": "grain-05-3@example.invalid"
+    },
+    "publishedOn": "2026-09-21"
+  },
+  {
+    "id": "zd-176",
+    "type": "sell",
+    "crop": "Кукуруза",
+    "grade": null,
+    "volumeTonnes": 130,
+    "pricePerTonne": 13100,
+    "region": "Саратовская область",
+    "location": {
+      "address": "г. Саратов, склад «Волжский сноп»",
+      "latitude": 51.5819,
+      "longitude": 46.0281
+    },
+    "participant": {
+      "id": "grain-06-1",
+      "name": "Волжский сноп",
+      "contactName": "Владимир",
+      "email": "grain-06-1@example.invalid"
+    },
+    "publishedOn": "2026-09-20"
+  },
+  {
+    "id": "zd-177",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "4",
+    "volumeTonnes": 500,
+    "pricePerTonne": 14900,
+    "region": "Алтайский край",
+    "location": {
+      "address": "г. Барнаул, склад «Алтайский горизонт Торг»",
+      "latitude": 53.355,
+      "longitude": 83.745
+    },
+    "participant": {
+      "id": "grain-07-2",
+      "name": "Алтайский горизонт Торг",
+      "contactName": "Олег",
+      "email": "grain-07-2@example.invalid"
+    },
+    "publishedOn": "2026-09-20"
+  },
+  {
+    "id": "zd-178",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "1",
+    "volumeTonnes": 650,
+    "pricePerTonne": 12500,
+    "region": "Омская область",
+    "location": {
+      "address": "г. Омск, склад «Иртышский вал Ресурс»",
+      "latitude": 54.9919,
+      "longitude": 73.398
+    },
+    "participant": {
+      "id": "grain-08-3",
+      "name": "Иртышский вал Ресурс",
+      "contactName": "Павел",
+      "email": "grain-08-3@example.invalid"
+    },
+    "publishedOn": "2026-09-20"
+  },
+  {
+    "id": "zd-179",
+    "type": "sell",
+    "crop": "Ячмень",
+    "grade": "2",
+    "volumeTonnes": 950,
+    "pricePerTonne": 12200,
+    "region": "Самарская область",
+    "location": {
+      "address": "г. Самара, склад «Жигулёвский рубеж Ресурс»",
+      "latitude": 53.197,
+      "longitude": 50.1493
+    },
+    "participant": {
+      "id": "grain-09-3",
+      "name": "Жигулёвский рубеж Ресурс",
+      "contactName": "Вера",
+      "email": "grain-09-3@example.invalid"
+    },
+    "publishedOn": "2026-09-19"
+  },
+  {
+    "id": "zd-180",
+    "type": "sell",
+    "crop": "Пшеница",
+    "grade": "3",
+    "volumeTonnes": 350,
+    "pricePerTonne": 14600,
+    "region": "Оренбургская область",
+    "location": {
+      "address": "г. Оренбург, склад «Приуральский ток Торг»",
+      "latitude": 51.78,
+      "longitude": 55.11
+    },
+    "participant": {
+      "id": "grain-10-2",
+      "name": "Приуральский ток Торг",
+      "contactName": "Вера",
+      "email": "grain-10-2@example.invalid"
+    },
+    "publishedOn": "2026-09-19"
+  }
+]

@@ -1,0 +1,223 @@
+.workflow-page { max-width: 1544px; display: grid; align-content: start; gap: 20px; }
+.workflow-page .breadcrumbs, .workflow-page .catalog-title { margin-bottom: 0; }
+.workflow-panel { border: 1px solid var(--line); border-radius: 16px; background: var(--paper); padding: clamp(18px, 2vw, 30px); }
+.workflow-panel h2 { font-size: clamp(20px, 1.3vw, 25px); line-height: 1.3; font-weight: 600; }
+.workflow-stack { display: grid; align-content: start; gap: 14px; min-width: 0; }
+.workflow-stack > .button, .workflow-stack > .reset-button { justify-self: start; }
+.contact-panel .workflow-stack > .button { justify-self: stretch; }
+.workflow-muted, .workflow-field small { color: var(--muted); }
+.workflow-heading, .workflow-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.workflow-heading { justify-content: space-between; }
+.workflow-tabs { margin: 0; padding-bottom: 2px; }
+.workflow-fields, .analytics-metrics, .analytics-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; min-width: 0; }
+fieldset.workflow-fields { border: 0; padding: 0; }
+.workflow-field { display: grid; align-content: start; gap: 6px; min-width: 0; font-size: 14px; }
+.workflow-field :is(input, select, textarea) {
+  width: 100%; min-width: 0; min-height: 43px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--soft); color: var(--ink); padding: 8px 11px; font: inherit;
+}
+.workflow-field :disabled { color: var(--muted); }
+.workflow-check { display: flex; gap: 8px; align-items: baseline; font-size: 14px; }
+.workflow-check input { accent-color: var(--green); }
+.workflow-error { color: #a03834; }
+.workflow-table-wrap { overflow: auto; }
+.workflow-table { width: 100%; min-width: 360px; border-collapse: collapse; font-size: 14px; }
+.workflow-table th, .workflow-table td { padding: 11px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--line); }
+.workflow-table th { background: var(--pale-green); font-weight: 650; }
+.workflow-table td, .analytics-metrics dd { font-variant-numeric: tabular-nums; }
+.workflow-table tbody tr:last-child > * { border-bottom: 0; }
+.workflow-table td small { display: block; color: var(--muted); }
+.workflow-table a, .workflow-heading a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.workflow-status { padding: 4px 10px; border-radius: 8px; background: var(--pale-green); color: var(--green); font-size: 14px; }
+.workflow-inset, .workflow-history { margin: 0; padding: 10px 18px; }
+.workflow-history { list-style-position: inside; }
+.workflow-definition { display: grid; gap: 8px; }
+.workflow-definition > div { display: grid; grid-template-columns: minmax(125px, 20%) minmax(0, 1fr); gap: 16px; }
+.workflow-definition dt { color: var(--muted); }
+.workflow-panel summary { cursor: pointer; color: var(--green); }
+.analytics-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.analytics-metrics dd { font-size: clamp(24px, 2.2vw, 38px); font-weight: 680; color: var(--green); }
+.analytics-bar { display: grid; align-items: center; grid-template-columns: minmax(70px, 160px) auto; gap: 10px; }
+.analytics-bar meter { width: 100%; accent-color: var(--green); }
+.listing-description { white-space: pre-wrap; overflow-wrap: anywhere; }
+.route-legend { display: flex; gap: 16px; margin-top: 8px; font-size: 12px; color: var(--muted); }
+.route-legend span { display: flex; align-items: center; gap: 6px; }
+.route-legend span::before { width: 9px; height: 9px; border-radius: 50%; background: var(--green); content: ""; }
+.route-legend span + span::before { background: var(--link-blue); }
+.workflow-select { max-width: 540px; }
+
+.analytics-table-scroll { max-height: 535px; }
+.analytics-table-scroll th { position: sticky; top: 0; }
+.analytics-bar meter::-webkit-meter-optimum-value { background: var(--green); }
+.price-trend .workflow-heading p { margin-top: 4px; font-size: 14px; }
+.price-trend-body { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); align-items: center; gap: clamp(20px, 3vw, 52px); }
+.price-chart { width: 100%; display: block; }
+.price-chart text { fill: var(--muted); font: 13px "Inter Variable", sans-serif; }
+.price-grid { stroke: var(--line); }
+.price-sell { color: var(--green); }
+.price-buy { color: var(--link-blue); }
+.price-chart :is(.price-sell, .price-buy) { stroke: currentColor; fill: currentColor; }
+.price-chart g > g > line { stroke-width: 2.5; }
+.price-chart .price-buy line { stroke-dasharray: 6 4; }
+.price-key { display: flex; justify-content: center; gap: 22px; font-size: 13px; }
+.price-key span { display: inline-flex; align-items: center; gap: 6px; }
+.price-key span::before { content: ""; width: 24px; border-top: 3px solid; }
+.price-key .price-buy::before { border-top-style: dashed; }
+.price-trend .workflow-table { min-width: 280px; }
+.price-trend .workflow-table tbody th { background: transparent; font-weight: 500; }
+.price-trend .workflow-table :is(td, th):not(:first-child) { text-align: right; }
+@media (max-width: 950px) { .price-trend-body { grid-template-columns: 1fr; } }
+
+.comparison-place { max-width: 32rem; margin-bottom: 12px; }
+
+.account-layout {
+  display: grid;
+  grid-template-columns: minmax(170px, 15.1%) minmax(0, 67.25%);
+  align-items: start;
+  gap: clamp(20px, 1.67vw, 32px);
+}
+.account-sidebar, .account-content, .account-switch, .account-profile {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+}
+.account-sidebar, .account-content { gap: clamp(16px, 1.25vw, 24px); }
+.account-layout--work { grid-template-columns: minmax(170px, 15.1%) minmax(0, 1fr); }
+.account-nav { display: grid; padding: 4px clamp(16px, 1.67vw, 32px); }
+.account-nav a {
+  display: flex;
+  align-items: center;
+  min-height: clamp(50px, 4.17vw, 80px);
+  gap: 10px;
+  color: var(--muted);
+  font-size: clamp(13px, .94vw, 18px);
+}
+.account-nav a::before { width: 5px; height: 5px; border: solid currentColor; border-width: 1px 1px 0 0; transform: rotate(45deg); content: ""; }
+.account-nav a + a { border-top: 1px solid var(--line); }
+.account-nav a:hover { color: var(--green); }
+.account-nav a[aria-current="page"] { color: var(--ink); font-weight: 550; }
+.account-switch { gap: 10px; padding-inline: 10px; }
+.account-switch .reset-button, .account-content > .button { justify-self: start; }
+.account-profile { gap: clamp(24px, 2.7vw, 52px); }
+.account-profile-heading { display: flex; align-items: start; justify-content: space-between; gap: 18px; }
+.account-profile-heading h2 { font-size: clamp(20px, 1.25vw, 24px); font-weight: 550; }
+.account-profile-heading .company-rating-inline { margin-left: 52px; }
+.account-profile-nav { display: flex; flex-wrap: wrap; gap: clamp(20px, 3.65vw, 70px); }
+.account-profile-nav a { color: var(--muted); padding-block: 5px; }
+.account-profile-nav a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+.account-profile :is(.detail-section, .company-description) { margin-top: 0; }
+.account-profile .company-requisites { padding-top: 5px; }
+.account-profile .company-facts-summary { justify-items: start; }
+.account-profile .company-reviews-overview { grid-template-columns: minmax(0, 1fr); }
+.account-profile-form { gap: clamp(16px, 1.4vw, 27px); }
+.account-profile-form h2 { font-size: clamp(20px, 1.25vw, 24px); font-weight: 550; }
+.account-profile-form .workflow-fields { grid-template-columns: 1fr; gap: 0; }
+.account-profile-form .workflow-field {
+  grid-template-columns: minmax(140px, 19%) minmax(0, 1fr);
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-block: clamp(12px, 1vw, 19px);
+  color: var(--muted);
+}
+.account-profile-form .workflow-actions { justify-content: end; }
+.account-sign-in {
+  display: grid;
+  place-items: start center;
+  min-height: clamp(450px, 54vw, 1037px);
+  padding-top: clamp(100px, 14vw, 269px);
+}
+.account-sign-in-form {
+  display: grid;
+  justify-items: center;
+  width: min(100%, clamp(380px, 34.74vw, 667px));
+  gap: clamp(24px, 1.67vw, 32px);
+}
+.account-sign-in-panel { width: 100%; padding: clamp(18px, 1.67vw, 32px); }
+.account-sign-in-panel p { color: var(--muted); margin-bottom: 16px; }
+.account-empty { display: grid; justify-items: start; gap: 16px; max-width: 65ch; }
+.account-back { justify-self: start; }
+.listing-editor .field-wide { grid-column: 1 / -1; }
+.account-sign-in-form h1 { text-align: center; font-size: clamp(26px, 2.1vw, 40px); font-weight: 550; }
+.account-sign-in-form > .button { width: 64.5%; min-height: clamp(48px, 4.17vw, 80px); }
+.account-sign-in-form > .button:disabled { background: #748e7e; cursor: default; }
+
+.detail-location .company-route-summary { display: grid; gap: 4px; justify-content: start; padding: 12px 16px; margin-block: 12px; background: var(--pale-green); border-radius: 12px; }
+
+.detail-map .delivery-pin { display: grid; place-items: center; background: var(--green); border: 2px solid white; border-radius: 50%; color: white; font-weight: 650; line-height: 1; }
+.detail-map .delivery-pin.listing-pin--destination { background: var(--link-blue); }
+
+.account-tools { display: grid; gap: 8px; padding-inline: 10px; font-size: 14px; }
+.account-tools a { width: fit-content; color: var(--muted); }
+.account-tools a:hover, .account-tools a[aria-current="page"] { color: var(--green); text-decoration: underline; }
+.account-section { display: grid; align-content: start; min-width: 0; gap: clamp(16px, 1.67vw, 32px); }
+.account-section h2, .account-security h2 { font-weight: 550; font-size: clamp(19px, 1.15vw, 22px); }
+.account-section h3 { font-size: clamp(17px, 1.04vw, 20px); font-weight: 550; }
+.account-page .button--green { background: var(--green); }
+.account-page .button--green:hover { background: #104824; }
+.account-outline { border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
+.account-outline:hover { border-color: #a8bbae; background: #f5f9f6; }
+.owned-listings > .button, .owned-actions .button, .editor-actions .button { min-width: clamp(160px, 12.5vw, 240px); }
+.owned-listings > .button, .listing-editor .type-switch { justify-self: start; }
+.owned-list, .owned-list > li { display: grid; gap: clamp(14px, 1.25vw, 24px); }
+.owned-list time { color: var(--muted); font-size: 14px; }
+.owned-info { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.owned-location { grid-row: span 2; display: grid; gap: 16px; }
+.owned-info .listing-specs { grid-column: 1; }
+.owned-card { min-height: clamp(215px, 18vw, 346px); }
+.owned-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+
+.listing-editor { width: 100%; max-width: 1248px; }
+.listing-editor .editor-panel { min-width: 0; border: 0; padding: clamp(18px, 1.67vw, 32px); }
+.editor-panel h3 { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.editor-basics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.editor-panel .workflow-field :is(input, select), .editor-description textarea { background: #f8f8f8; border-color: transparent; min-height: clamp(44px, 3.12vw, 60px); }
+.editor-panel .workflow-field input:read-only { color: var(--muted); }
+.editor-grade { position: relative; }
+.editor-grade select { appearance: none; padding-inline-end: 36px; }
+.editor-grade::after {
+  content: ''; position: absolute; width: 24px; height: 24px; inset-inline-end: 9px;
+  bottom: calc((clamp(44px, 3.12vw, 60px) - 24px) / 2);
+  background: url('./assets/figma/chevron.svg') center no-repeat;
+  transform: rotate(180deg); pointer-events: none;
+}
+.editor-actions { display: flex; justify-content: space-between; gap: 12px; }
+.editor-description textarea { min-height: clamp(125px, 9.58vw, 184px); resize: vertical; }
+
+.tariff-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.25vw, 24px); }
+.tariff-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: 20px; background: #ecf0f4; box-shadow: var(--card-shadow); }
+.tariff-card--start, .plan-checkout .tariff-card { background: #ecf3ed; }
+.tariff-art { position: relative; aspect-ratio: 400 / 254; overflow: hidden; }
+.tariff-art img { position: absolute; right: -2%; top: -21%; width: 80%; height: auto; }
+.tariff-summary { display: grid; gap: 16px; flex: 1; padding: clamp(12px, .84vw, 16px); margin: 0 clamp(13px, 1.67vw, 32px) clamp(15px, 1.67vw, 32px); background: white; border-radius: 16px; }
+.tariff-summary dl { display: grid; gap: 16px; font-size: clamp(13px, .84vw, 16px); }
+.tariff-summary dl > div { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 5px; }
+.tariff-summary dd { font-weight: 550; }
+.tariff-choose { background: var(--pale-green); color: var(--ink); font-weight: 600; margin-top: 4px; }
+.tariff-choose:hover { background: #dceade; }
+.tariff-choose:disabled { color: var(--green); cursor: default; }
+.plan-checkout { display: grid; grid-template-columns: minmax(200px, 40%) minmax(280px, 1fr); gap: clamp(22px, 3.75vw, 72px); padding-left: min(7vw, 148px); }
+.plan-checkout .account-section { gap: 16px; }
+.plan-checkout form > .button { margin-top: 24px; }
+.cancel-plan { text-align: center; }
+.renewal-options { display: flex; gap: 14px; flex-wrap: wrap; border: 0; border-top: 1px solid var(--line); padding: 12px 0; }
+.renewal-options legend { padding-right: 12px; }
+.renewal-options input { accent-color: var(--link-blue); }
+.billing-record { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: clamp(14px, 1.67vw, 32px); border-radius: 16px; background: #f7f7f7; }
+.billing-record a, .account-security a { color: var(--link-blue); }
+.billing-record a:hover, .account-security a:hover { text-decoration: underline; }
+.billing-settings { max-width: 910px; }
+.billing-settings > .button { justify-self: start; }
+.account-security h2 { margin-bottom: 18px; }
+.account-security dl > div { display: grid; align-items: center; grid-template-columns: minmax(100px, 16%) 1fr auto; gap: 14px; padding-block: clamp(18px, 1.65vw, 32px); border-top: 1px solid var(--line); }
+.account-security dt { color: var(--muted); }
+@media (max-width: 1100px) {
+  .account-layout { grid-template-columns: 180px minmax(0, 1fr); }
+  .plan-checkout { padding-left: 0; }
+  .editor-basics { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .account-layout, .plan-checkout, .tariff-grid { grid-template-columns: 1fr; }
+  .tariff-art { max-height: 200px; }
+  .owned-info { grid-template-columns: 1fr; }
+  .owned-location { grid-row: auto; }
+}

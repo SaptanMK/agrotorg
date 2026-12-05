@@ -1,0 +1,24 @@
+# Node / Vite
+**/node_modules/
+**/dist/
+**/test-results/
+**/playwright-report/
+
+# Python
+**/__pycache__/
+*.py[cod]
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated parser outputs
+analytics/data/zol_zernodar.csv
+analytics/data/grain_parser_notebook_output.csv
+
+# Uncompressed analytics dataset is generated locally
+analytics/data/grain_dashboard_data.csv
