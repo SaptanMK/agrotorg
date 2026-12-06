@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { HeroCarousel, HomeExtras } from '../components/HomeExtras'
 import { ListingCard } from '../components/ListingCard'
+import { MarketAnalyticsPreview } from '../components/MarketAnalyticsPreview'
 import { MarketSwitch } from '../components/MarketSwitch'
 import { crops, newestFirst, regions, type ListingType } from '../data/catalog'
 
@@ -27,7 +28,7 @@ export function HomePage() {
   return (
     <>
       <HeroCarousel />
-      <section className="home-width home-listings" aria-labelledby="home-listings-title">
+      <section className="home-width home-listings home-listings--with-analytics" aria-labelledby="home-listings-title">
         <h2 id="home-listings-title">Последние объявления</h2>
         <div className="home-listings-toolbar">
           <MarketSwitch value={type} onChange={setType} />
@@ -59,6 +60,7 @@ export function HomePage() {
           <Link className="button button--secondary" to={{ pathname: '/catalog', search: catalogSearch }}>Показать все объявления</Link>
         </div>}
       </section>
+      <MarketAnalyticsPreview />
       <HomeExtras />
     </>
   )

@@ -12,7 +12,7 @@ function monthNumber(month: string) {
   return year * 12 + number - 1
 }
 
-export function MarketPriceTrend({ rows }: { rows: PriceRow[] }) {
+export function MarketPriceTrend({ rows, compact = false }: { rows: PriceRow[]; compact?: boolean }) {
   const [selection, setSelection] = useState('Пшеница')
   const crops = [...new Set(rows.map((row) => row.crop))].sort()
   const crop = crops.includes(selection) ? selection : crops[0]
@@ -37,7 +37,9 @@ export function MarketPriceTrend({ rows }: { rows: PriceRow[] }) {
   const y = (value: number) => 157 - (value - bottom) / (top - bottom) * 132
   const date = (month: string) => monthFormat.format(new Date(month + '-01T00:00:00Z')).replace(/\s*г\.$/, '')
 
-  return <section className="workflow-panel workflow-stack price-trend">
+  const Wrapper = compact ? 'div' : 'section'
+
+  return <Wrapper className={`${compact ? '' : 'workflow-panel workflow-stack'} price-trend${compact ? ' price-trend--compact' : ''}`}>
     <div className="workflow-heading"><div>
       <h2>Динамика цен по месяцам</h2>
       <p className="workflow-muted">Средняя заявленная цена за тонну, ₽ · {crop}</p>
@@ -49,9 +51,10 @@ export function MarketPriceTrend({ rows }: { rows: PriceRow[] }) {
       </label>}
     </div>
     <div className="price-trend-body">
-      <div aria-hidden="true">
+      <div aria-hidden={!compact}>
         <div className="price-key">{sides.map((side) => <span key={side} className={'price-' + side}>{labels[side]}</span>)}</div>
-        <svg viewBox="0 0 675 193" className="price-chart">
+        <svg viewBox="0 0 675 193" className="price-chart" role={compact ? 'img' : undefined}
+          aria-label={compact ? `Динамика цен на ${crop}: предложение и спрос, рублей за тонну` : undefined}>
           {[top, (top + bottom) / 2, bottom].map((tick) => <g key={tick}>
             <line className="price-grid" x1="62" x2="641" y1={y(tick)} y2={y(tick)} />
             <text x="53" y={y(tick) + 4} textAnchor="end">{formatNumber(tick)}</text>
@@ -72,12 +75,12 @@ export function MarketPriceTrend({ rows }: { rows: PriceRow[] }) {
           </g>)}
         </svg>
       </div>
-      <div className="workflow-table-wrap"><table className="workflow-table" aria-label={`Средние цены за тонну в рублях, ${crop}`}>
+      {!compact && <div className="workflow-table-wrap"><table className="workflow-table" aria-label={`Средние цены за тонну в рублях, ${crop}`}>
         <thead><tr><th scope="col">Месяц</th><th scope="col">Предложение</th><th scope="col">Спрос</th></tr></thead>
         <tbody>{months.map((row) => <tr key={row.month}><th scope="row">{date(row.month)}</th>
           {sides.map((side) => <td key={side}>{row[side] === undefined ? '—' : formatNumber(row[side])}</td>)}
         </tr>)}</tbody>
-      </table></div>
+      </table></div>}
     </div>
-  </section>
+  </Wrapper>
 }

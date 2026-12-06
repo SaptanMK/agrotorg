@@ -35,7 +35,7 @@ function MarketReport({ filter }: { filter: AnalyticsFilter }) {
     [<Amount amount={row.volumeTonnes} unit="т" />, <Amount amount={row.turnoverRub} unit="₽" />]
 
   return <>
-    <p className="workflow-muted">Модельная выборка · {sampleMarket.tradeSource.coverage}</p>
+    <p className="workflow-muted">Рынок зерна · {sampleMarket.tradeSource.coverage}</p>
     <dl className="analytics-metrics">
       {totals.map(({ label, amount, unit }) => <div key={label} className="workflow-panel">
         <dt>{label}</dt><dd><Amount amount={amount} unit={unit} /></dd>
